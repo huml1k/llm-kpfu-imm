@@ -218,3 +218,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Состояние бота и исходный файл расписания
+state/
+/data/original.xlsx

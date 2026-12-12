@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mechmat": {
+      "command": "/absolute/path/mechmat-bot/.venv/bin/python",
+      "args": ["/absolute/path/mechmat-bot/mcp_server.py"]
+    }
+  }
+}
